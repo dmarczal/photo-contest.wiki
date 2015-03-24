@@ -1,4 +1,4 @@
-## Sistema para gerenciar concursos de fotografia da UTFPR
+### Sistema para gerenciar concursos de fotografia da UTFPR
 
 #### Cenário:
 
