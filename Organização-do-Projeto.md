@@ -31,8 +31,15 @@ O acronimo SMART, por sua vez, indica:
 A aplicação permite ainda separar tarefas em Backlog, Ready, In Progress e Done.
 
 
-##Backlog
+###Backlog
 O backlog do produto descreve todas as funcionalidades que ainda serão desenvolvidas e adicionadas à aplicação. Nesta área podemos colocar Epics: tarefas grandes demais, mal definidas ou mal conhecidas, representadas por alta complexidade (pontuação); tarefas que serão realizadas em Sprints futuros; e tarefas que possuem dependencias que ainda serão desenvolvidas.
 
-##Ready
+###Ready
 Nesta seção devem ser adicionadas as tarefas que estão prontas pra serem desenvolvidas. Esta área representa o Sprint Backlog, que descreve as funcionalidades que serão construídas no Sprint atual. O ideal é que todas as tarefas nessa seção tenham baixa complexidade.
+
+
+###In Progress
+Indica as tarefas que estão em desenvolvimento no momento.
+
+###Done
+Tarefas concluídas.
