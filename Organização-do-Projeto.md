@@ -1,11 +1,10 @@
-# Organização do Projeto
 Utilizando o aplicativo <https://waffle.io/dmarczal/photo-contest> podemos administrar as user stories por meio dos issues do repositório no github. 
 
 O aplicativo permite criar novas Issues, delega-las aos contribuidores do projeto e definir sua complexidade através de uma pontuação.
 
 As issues do repositório representarão as User Stories e Tasks do projeto.
 
-##User Stories e Tasks
+#User Stories e Tasks
 O artigo em <http://www.mountaingoatsoftware.com/agile/user-stories> descreve User Stories como descrições sucintas de uma funcionalidade escritas seguindo o modelo: 
 
 >"Como um [usuário/administrador/visitante/...] devo poder [fazer login/cadastrar usuário/criar postagem/...] para que [veja minhas postagens/participe de um concurso/...]"
@@ -30,16 +29,23 @@ Em <http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/> o autor a
 * Time-Boxed - 
 A aplicação permite ainda separar tarefas em Backlog, Ready, In Progress e Done.
 
+#Seções Backlog, Ready, In progress e Done
+A aplicação também separa as issues de acordo com seu estado:
 
-###Backlog
+##Backlog
 O backlog do produto descreve todas as funcionalidades que ainda serão desenvolvidas e adicionadas à aplicação. Nesta área podemos colocar Epics: tarefas grandes demais, mal definidas ou mal conhecidas, representadas por alta complexidade (pontuação); tarefas que serão realizadas em Sprints futuros; e tarefas que possuem dependencias que ainda serão desenvolvidas.
 
-###Ready
+##Ready
 Nesta seção devem ser adicionadas as tarefas que estão prontas pra serem desenvolvidas. Esta área representa o Sprint Backlog, que descreve as funcionalidades que serão construídas no Sprint atual. O ideal é que todas as tarefas nessa seção tenham baixa complexidade.
 
 
-###In Progress
+##In Progress
 Indica as tarefas que estão em desenvolvimento no momento.
 
-###Done
+##Done
 Tarefas concluídas.
+
+
+#Labels
+
+Para separar as tarefas de acordo com a área do projeto aonde estão envolvidas foram criadas as etiquetas: admin, photographers, voters e public.
