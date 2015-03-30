@@ -12,7 +12,7 @@ O artigo em <http://www.mountaingoatsoftware.com/agile/user-stories> descreve Us
 
 Tasks são tarefas pequenas que compõem uma User Story. Por exemplo uma User Story como "Como um aluno eu desejo enviar uma fotografia para participar do concurso atual" poderia ser quebrada em diversas Tasks como "Criar a função de upload de arquivos", "Criar o formulário de envio de arquivos" e assim por diante.
 
-A postagem em <http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/> apresenta os acronimos INVEST e SMART para guiar a criação de boas user Stories e Tasks. 
+Em <http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/> o autor apresenta os acronimos INVEST e SMART para guiar a criação de boas user Stories e Tasks. 
 
 **INVEST** quer dizer: 
 * Independent -  não deve ser dependente de outras tarefas;
