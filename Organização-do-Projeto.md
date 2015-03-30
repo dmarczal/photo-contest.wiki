@@ -1,14 +1,33 @@
 # Organização do Projeto
-Utilizando o aplicativo <https://waffle.io/> podemos administrar as user stories por meio dos issues do repositório no github. 
+Utilizando o aplicativo <https://waffle.io/dmarczal/photo-contest> podemos administrar as user stories por meio dos issues do repositório no github. 
 
-O aplicativo permite criar novas tarefas (issues do repositório), delegar tarefas para cada um dos contribuidores e definir a complexidade da tarefa através de uma pontuação.
+O aplicativo permite criar novas Issues, delega-las aos contribuidores do projeto e definir sua complexidade através de uma pontuação.
 
-##User Stories
-Cada funcionalidade deve ser descrita como uma User Story. O artigo em <http://www.mountaingoatsoftware.com/agile/user-stories> descreve User Stories como descrições sucintas de uma funcionalidade escritas seguindo o modelo: 
+As issues do repositório representarão as User Stories e Tasks do projeto.
+
+##User Stories e Tasks
+O artigo em <http://www.mountaingoatsoftware.com/agile/user-stories> descreve User Stories como descrições sucintas de uma funcionalidade escritas seguindo o modelo: 
+
 >"Como um [usuário/administrador/visitante/...] devo poder [fazer login/cadastrar usuário/criar postagem/...] para que [veja minhas postagens/participe de um concurso/...]"
 
-A postagem em <http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/> apresenta os acronimos INVEST e SMART para guiar a criação de boas user Stories. O acronimo INVEST representa: Independente, Negociavel, Valioso... (falta acabar)
+Tasks são tarefas pequenas que compõem uma User Story. Por exemplo uma User Story como "Como um aluno eu desejo enviar uma fotografia para participar do concurso atual" poderia ser quebrada em diversas Tasks como "Criar a função de upload de arquivos", "Criar o formulário de envio de arquivos" e assim por diante.
 
+A postagem em <http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/> apresenta os acronimos INVEST e SMART para guiar a criação de boas user Stories e Tasks. 
+
+INVEST quer dizer: 
+* Independent -  não deve ser dependente de outras tarefas;
+* Negotiable - deve ser negociável de forma que tanto o Product Owner como o Development Team possam definir detalhes, requisitos e exigências bem como fazer concessões;
+* Valuable - deve ter utilidade e valor claros para o projeto;
+* Estimable - ao ler o título da tarefa o desenvolvedor deve ser capaz de estimar sua dificuldade;
+* Small - deve ser pequena, pra contribuir com a facilidade de estimativa e para ser nuclear -- tarefas com complexidade maior que 5 devem ser quebradas em tarefas menores;
+* Testable - uma tarefa como "desenvolver o cadastro de alunos" está pronta quando é possível cadastrar alunos, da mesma maneira uma tarefa testável tem um objetivo claro e, portanto, testes simples de serem definidos.
+
+O acronimo SMART, por sua vez, indica:
+* Specific - Específica o bastante para que todos saibam o que está envolvido na tarefa, ajuda a evitar que tarefas se "sobreponham", tentando resolver os mesmos problemas.
+* Measurable - Quantificável, no sentido de se poder definir se a tarefa está pronta ou não. Assim como em T de INVEST, a tarefa deve ter objetivos claros e uma "linha de chegada" tão clara quanto.
+* Achievable - Alcançável, Tasks são divisões User Stories que representam tarefas simples completáveis dentro de um Sprint.
+* Relevant - 
+* Time-Boxed - 
 A aplicação permite ainda separar tarefas em Backlog, Ready, In Progress e Done.
 
 
