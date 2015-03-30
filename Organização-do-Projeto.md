@@ -9,7 +9,7 @@ O artigo em <http://www.mountaingoatsoftware.com/agile/user-stories> descreve Us
 
 >"Como um [usuário/administrador/visitante/...] devo poder [fazer login/cadastrar usuário/criar postagem/...] para que [veja minhas postagens/participe de um concurso/...]"
 
-Tasks são tarefas pequenas que compõem uma User Story. Por exemplo uma User Story como "Como um aluno eu desejo enviar uma fotografia para participar do concurso atual" poderia ser quebrada em diversas Tasks como "Criar a função de upload de arquivos", "Criar o formulário de envio de arquivos" e assim por diante.
+Tasks são tarefas pequenas que compõem uma User Story. Por exemplo uma User Story como "Como um aluno eu desejo enviar uma fotografia para participar do concurso atual" poderia ser quebrada em diversas Tasks como "Criar a função de upload de arquivos", "Criar o formulário de envio de arquivos" e assim por diante. <http://www.scaledagileframework.com/tasks/>
 
 Em <http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/> o autor apresenta os acronimos INVEST e SMART para guiar a criação de boas user Stories e Tasks. 
 
