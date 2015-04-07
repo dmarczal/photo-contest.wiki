@@ -49,3 +49,6 @@ Tarefas concluídas.
 #Labels
 
 Para separar as tarefas de acordo com a área do projeto aonde estão envolvidas foram criadas as etiquetas: admin, photographers, voters e public.
+
+#Material sobre SCRUM
+https://docs.google.com/presentation/d/13dCh44bW2ojygFOpIKGEX-uUN3zsI7JcMc5jQz4qXQw/edit?usp=sharing
