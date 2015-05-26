@@ -1,1 +1,1 @@
-![Esquema do Banco de Dados](https://lh3.googleusercontent.com/mE5gvnzbLX6QokZz7kU_m5kDJhMlwe7rqEcDbdhgcLy9p0e6Txn009n4OYy468axC8bIYwdmf0yji1M=w1894-h823)
+![Esquema do Banco de Dados](https://drive.google.com/uc?export=download&id=0B-ZT7Dw_OyNfX3gyVUhEQXowYjQ)
