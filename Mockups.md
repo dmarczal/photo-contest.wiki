@@ -1,3 +1,5 @@
 Mockups desenvolvidos no dia 25/05/2015
 
 ![](https://lh3.googleusercontent.com/vdFkU3Q2zDIWtYKbT-Fb-LpR2PGwAr8VC8BU6BAkDcJdOVGIbjWNGDUj2BW6CwgYZFT2EzDWqdX8bVbj_oqRD3mlv23xgg=w1256-h558-rw)
+
+![Collor Palete](https://drive.google.com/file/d/0B-ZT7Dw_OyNfUU9HNnl1WFBQdWs/view)
