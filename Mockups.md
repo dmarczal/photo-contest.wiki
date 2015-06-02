@@ -6,6 +6,6 @@ Mockups desenvolvidos no dia 25/05/2015
 **Utilizar Bootstrap Material no layout da aplicação**
 https://github.com/FezVrasta/bootstrap-material-design
 
-# Mockups orientando o desenvolvimento do layout da aplicação:
+# Mockups da aplicação:
 ## Área Administrativa
 ![](https://drive.google.com/uc?export=download&id=0B-ZT7Dw_OyNfN185SDd6ZkQ5OGs)
