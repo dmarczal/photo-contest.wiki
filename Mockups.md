@@ -10,6 +10,12 @@ https://github.com/FezVrasta/bootstrap-material-design
 ## Área Administrativa
 ![](https://drive.google.com/uc?export=download&id=0B-ZT7Dw_OyNfN185SDd6ZkQ5OGs)
 
+## Área Administrativa - Criar concurso
+![](https://drive.google.com/uc?export=download&id=0B-ZT7Dw_OyNfQ1c3ZDRsZmpYejQ)
+
+## Área Administrativa - Aprovar fotos
+![](https://drive.google.com/uc?export=download&id=0B-ZT7Dw_OyNfOGdKSnl4OXFzalk)
+
 ## Concursos
 ![](https://drive.google.com/uc?export=download&id=0B-ZT7Dw_OyNfQW5taWFzc2RrRTg)
 
