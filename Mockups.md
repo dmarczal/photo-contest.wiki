@@ -9,3 +9,21 @@ https://github.com/FezVrasta/bootstrap-material-design
 # Mockups da aplicação:
 ## Área Administrativa
 ![](https://drive.google.com/uc?export=download&id=0B-ZT7Dw_OyNfN185SDd6ZkQ5OGs)
+
+## Concursos
+![](https://drive.google.com/uc?export=download&id=0B-ZT7Dw_OyNfQW5taWFzc2RrRTg
+
+## Voto
+![](https://drive.google.com/uc?export=download&id=0B-ZT7Dw_OyNfbFJTR2laQ0YxYTg
+
+## Fotografia
+![](https://drive.google.com/uc?export=download&id=0B-ZT7Dw_OyNfcGxVcEdNcnFnVDA
+
+## Home
+![](https://drive.google.com/uc?export=download&id=0B-ZT7Dw_OyNfQ25TWXd4aVpfNGM
+
+## Hall
+![](https://drive.google.com/uc?export=download&id=0B-ZT7Dw_OyNfZ04wNUtteDZoRkU
+
+## Perfil do Usuário
+![](https://drive.google.com/uc?export=download&id=0B-ZT7Dw_OyNfUFJmVUx6R0ZuZUU
